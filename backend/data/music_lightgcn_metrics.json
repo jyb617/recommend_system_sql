@@ -1,0 +1,23 @@
+{
+  "algorithm": "lightgcn",
+  "domain": "music",
+  "split": "random",
+  "rows": [
+    {
+      "label": "Random Split Precision@N",
+      "mode": "lightgcn",
+      "target": "random_validation",
+      "metrics": {
+        "EvaluatedUsers": 29886.0,
+        "Hit@10": 0.158067,
+        "Accuracy@10": 0.021448,
+        "Precision@10": 0.021448,
+        "Recall@10": 0.034277,
+        "Hit@20": 0.223918,
+        "Accuracy@20": 0.016986,
+        "Precision@20": 0.016986,
+        "Recall@20": 0.054293
+      }
+    }
+  ]
+}

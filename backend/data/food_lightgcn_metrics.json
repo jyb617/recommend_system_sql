@@ -1,0 +1,23 @@
+{
+  "algorithm": "lightgcn",
+  "domain": "food",
+  "split": "random",
+  "rows": [
+    {
+      "label": "Random Split Precision@N",
+      "mode": "lightgcn",
+      "target": "random_validation",
+      "metrics": {
+        "EvaluatedUsers": 19815.0,
+        "Hit@10": 0.073682,
+        "Accuracy@10": 0.008483,
+        "Precision@10": 0.008483,
+        "Recall@10": 0.021087,
+        "Hit@20": 0.113046,
+        "Accuracy@20": 0.006924,
+        "Precision@20": 0.006924,
+        "Recall@20": 0.034421
+      }
+    }
+  ]
+}

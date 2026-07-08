@@ -1,0 +1,30 @@
+[
+  {
+    "id": "listener-001",
+    "name": "旅客 001",
+    "seat": "12A",
+    "preferred_genres": ["pop", "chill", "ambient"],
+    "history_song_ids": ["song-001", "song-006"]
+  },
+  {
+    "id": "listener-002",
+    "name": "旅客 002",
+    "seat": "18C",
+    "preferred_genres": ["jazz", "vocal", "instrumental"],
+    "history_song_ids": ["song-002", "song-007"]
+  },
+  {
+    "id": "listener-003",
+    "name": "旅客 003",
+    "seat": "22F",
+    "preferred_genres": ["electronic", "dance", "pop"],
+    "history_song_ids": ["song-003", "song-008"]
+  },
+  {
+    "id": "listener-004",
+    "name": "旅客 004",
+    "seat": "7D",
+    "preferred_genres": ["folk", "acoustic", "rock"],
+    "history_song_ids": ["song-004", "song-005"]
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "recipe-101",
+    "recipe_id": 101,
+    "name": "香草烤鸡胸配藜麦",
+    "cuisine": "西式轻食",
+    "tags": ["高蛋白", "低脂", "正餐"],
+    "allergens": [],
+    "calories": 420,
+    "image_seed": "herb-chicken-quinoa",
+    "popularity": 9.1
+  },
+  {
+    "id": "recipe-102",
+    "recipe_id": 102,
+    "name": "番茄罗勒意面",
+    "cuisine": "意式",
+    "tags": ["素食", "正餐", "酸甜"],
+    "allergens": ["gluten"],
+    "calories": 510,
+    "image_seed": "tomato-basil-pasta",
+    "popularity": 8.7
+  },
+  {
+    "id": "recipe-103",
+    "recipe_id": 103,
+    "name": "椰香咖喱蔬菜饭",
+    "cuisine": "东南亚",
+    "tags": ["素食", "微辣", "正餐"],
+    "allergens": ["tree_nuts"],
+    "calories": 560,
+    "image_seed": "coconut-curry-rice",
+    "popularity": 8.3
+  },
+  {
+    "id": "recipe-104",
+    "recipe_id": 104,
+    "name": "三文鱼牛油果沙拉",
+    "cuisine": "西式轻食",
+    "tags": ["高蛋白", "冷餐", "低碳"],
+    "allergens": ["fish"],
+    "calories": 390,
+    "image_seed": "salmon-avocado-salad",
+    "popularity": 8.8
+  },
+  {
+    "id": "recipe-105",
+    "recipe_id": 105,
+    "name": "黑椒牛肉饭",
+    "cuisine": "中式",
+    "tags": ["热餐", "正餐", "高蛋白"],
+    "allergens": ["soy"],
+    "calories": 620,
+    "image_seed": "black-pepper-beef-rice",
+    "popularity": 9.3
+  },
+  {
+    "id": "recipe-106",
+    "recipe_id": 106,
+    "name": "南瓜浓汤配全麦面包",
+    "cuisine": "西式",
+    "tags": ["热汤", "素食", "轻食"],
+    "allergens": ["dairy", "gluten"],
+    "calories": 360,
+    "image_seed": "pumpkin-soup-bread",
+    "popularity": 7.8
+  },
+  {
+    "id": "recipe-107",
+    "recipe_id": 107,
+    "name": "照烧鸡肉便当",
+    "cuisine": "日式",
+    "tags": ["热餐", "正餐", "高蛋白"],
+    "allergens": ["soy", "sesame"],
+    "calories": 590,
+    "image_seed": "teriyaki-chicken-bento",
+    "popularity": 9.0
+  },
+  {
+    "id": "recipe-108",
+    "recipe_id": 108,
+    "name": "鹰嘴豆彩蔬碗",
+    "cuisine": "地中海",
+    "tags": ["素食", "高纤维", "冷餐"],
+    "allergens": [],
+    "calories": 430,
+    "image_seed": "chickpea-veggie-bowl",
+    "popularity": 8.1
+  },
+  {
+    "id": "recipe-109",
+    "recipe_id": 109,
+    "name": "虾仁菠萝炒饭",
+    "cuisine": "东南亚",
+    "tags": ["酸甜", "热餐", "正餐"],
+    "allergens": ["shellfish", "egg"],
+    "calories": 540,
+    "image_seed": "shrimp-pineapple-rice",
+    "popularity": 8.6
+  },
+  {
+    "id": "recipe-110",
+    "recipe_id": 110,
+    "name": "莓果燕麦杯",
+    "cuisine": "西式轻食",
+    "tags": ["早餐", "甜口", "冷餐"],
+    "allergens": ["dairy", "gluten"],
+    "calories": 310,
+    "image_seed": "berry-oat-cup",
+    "popularity": 7.9
+  }
+]
